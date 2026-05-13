@@ -30,7 +30,7 @@ class _PortfolioButtonState extends State<PortfolioButton> {
 
   String? _extractedText;
   static const Color primaryColor = Color(0xffFF6500);
- 
+  static const String apiKey = '';
   static const List<String> _preferredGeminiModels = [
     'gemini-2.0-flash',
     'gemini-2.0-flash-lite',
